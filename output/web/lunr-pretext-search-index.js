@@ -10,13 +10,13 @@ var ptx_lunr_docs = [
   "body": "  "
 },
 {
-  "id": "sec-section-name",
+  "id": "sec1-defbasicasconjuntos",
   "level": "1",
-  "url": "sec-section-name.html",
+  "url": "sec1-defbasicasconjuntos.html",
   "type": "Section",
   "number": "1.1",
-  "title": "Section Title",
-  "body": " Section Title  Text of section.  "
+  "title": "Definiciones básicas de conjuntos",
+  "body": " Definiciones básicas de conjuntos  Entenderemos en estas notas de clase un conjunto como una colección bien definida de elementos.  "
 },
 {
   "id": "backmatter-2",
