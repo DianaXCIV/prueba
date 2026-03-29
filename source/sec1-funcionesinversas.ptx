@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec1-funcionesinversas" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Funciones inversas</title>
+
+  <p>Una función <m>f</m> es <term>inyectiva</term> o <term>uno a uno</term>, si para todo <m>y\in Ran(f)</m> existe un ÚNICO <m>x\in Dom(f)</m>, tal que <m>y=f(x)</m>.</p>
+  <p>En otras palabras, toda salida de la función <m>f</m> proviene de una única entrada.</p>
+  <example>
+    <ol>
+      <li><m>f(x)=\frac{3}{4}x-1</m></li>
+      <li><m>g(x)=\sqrt{x}</m></li>
+      <li><m>h(x)=e^x</m></li>
+    </ol>
+  </example>
+  <proposition xml:id="prop-eqinversainyectiva">
+    <statement>
+      <p>Una función <m>f</m> es invertible si, y sólo si, es inyectiva.</p>
+    </statement>
+  </proposition>
+  <definition xml:id="def-funinversa">
+    <statement>
+      <p>Si una función <m>f</m> es invertible, entonces su inversa <m>f^{-1}</m> se define por</p>
+      <me>f^{-1}(y)=x \text{ si, y sólo si, }f(x)=y.</me>
+    </statement>
+  </definition>
+  <proposition xml:id="prop-domranginv">
+    <statement>
+      <p>Si <m>f</m> es invertible, entonces </p>
+      <ol>
+        <li><m>Dom(f^{-1})=Ran(f)</m> y <m>Ran(f^{-1})=Dom(f)</m>.</li>
+        <li><m>f^{-1}(f(x))=x</m>, para todo <m>x\in Dom(f)</m>.</li>
+        <li><m>f(f^{-1}(x))=x</m>, para todo <m>x\in Dom(f)</m>.</li>
+      </ol>
+    </statement>
+  </proposition>
+
+</section>

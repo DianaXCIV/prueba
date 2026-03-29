@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-funciones" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Capítulo 1: Funciones</title>
+
+  <introduction>
+    <p> En este capítulo empezaremos a explorar los diferentes tipos de funciones y sus propiedades. </p>
+  </introduction>
+
+  <!-- include sections -->
+  <xi:include href="sec1-funcionesinversas.ptx" />
+
+</chapter>
