@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec1-ch0-ecuaciones" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Ecuaciones</title>
+
+  <p>Una <term>ecuación</term> es una igualdad entre dos expresiones algebraicas que contienen al menos una incógnita (variable). A las ecuaciones se les puede asignar un valor de verdad dependiendo de los valores que tomen las incógnitas.</p>
+  <example>
+    <statement>
+      <ol>
+      <li><m>x+1=4</m> es una ecuación. Note que es falsa para <m>x=2</m>, porque <m>2+1\neq 4</m>, y es verdadera para <m>x=3</m>, porque <m>3+1=4</m>.</li>
+      <li><m>3a-5=1</m></li>
+      <li><m>1-2p=9p+10</m></li>
+      <li><m>x^2 +3x=4y</m></li>
+    </ol>
+    </statement>    
+  </example>
+  <p>Decimos que un valor, o unos valores, <term>satisface(n)</term> una ecuación si al evaluar la ecuación con dicho(s) valor(es), la igualdad se cumple. Esto es, si la expresión resultante de reemplazar la variable por dicho valor es verdadera.</p>
+  <p>Las ecuaciones que estaremos trabajando tienen a lo más, dos variables.</p>
+  <p>Las ecuaciones con dos variables son de especial interés en este curso porque ellas establecen una relación entre dichas cantidades. Y uno de los objetivos principales de este curso es el análisis y la clasificación de los tipos de relaciones entre variables, y de ver cómo cambia una variable cuando se dan cambios en la otra.</p>
+  <p>Estas relaciones entre variables se pueden describir de distintas maneras.</p>
+  <ul>
+    <li><p><alert>De manera verbal</alert>, <q>el número se obtiene de aumentar en tres el doble del otro número</q>.</p></li>
+    <li><p><alert>De manera algebraica</alert>, <m>y=3+2x</m>.</p></li>
+    <li><p><alert>De manera numérica</alert>, con una tabla de valores como la siguiente. En esta se escogen valores arbitrarios para <m>x</m>, y se calculan los correspondientes valores de <m>y</m>. En la tabla también se mostrarán los <term>pares ordenados</term>, arreglos de números donde el primer elemento es el valor de <m>x</m> y el segundo es el valor de <m>y</m>, que satisfacen la ecuación <m>y=2x+3</m>.</p>
+        <tabular top="medium">
+           <row header="yes" left="medium" bottom="medium" halign="center" valign="middle">
+            <cell right="medium"><m>x</m></cell><cell right="medium"><m>y = 2x + 3</m></cell><cell right="medium"><m>(x,\ y)</m></cell></row>
+           <row left="medium" bottom="minor" halign="center" valign="middle">
+            <cell right="minor"><m>0</m></cell><cell right="minor"><m>2\cdot 0+3=3</m></cell><cell right="medium"><m>(0,3)</m></cell></row>
+           <row left="medium" bottom="minor" halign="center" valign="middle">
+            <cell right="minor"><m>1</m></cell><cell right="minor"><m>2\cdot 1+3=5</m></cell><cell right="medium"><m>(1,5)</m></cell></row>
+           <row left="medium" bottom="minor" halign="center" valign="middle">
+            <cell right="minor"><m>2</m></cell><cell right="minor"><m>2\cdot 2+3=7</m></cell><cell right="medium"><m>(2,7)</m></cell></row>
+           <row left="medium" bottom="medium" halign="center" valign="middle">
+            <cell right="minor"><m>3</m></cell><cell right="minor"><m>2\cdot 3+3=9</m></cell><cell right="medium"><m>(3,9)</m></cell></row>
+        </tabular>
+      </li>
+      <li><p><alert>De manera gráfica</alert>,</p>
+        <image source="png-source/Ej-eclineal.png">
+          <shortdescription>Gráfica de la solución de la ecuación <m>y=2x+3</m></shortdescription></image>
+      </li>
+  </ul>
+  <exercises xml:id="exercises-ecuaciones">
+  <exercise>
+    <statement>
+      <p>Analice las siguientes ecuaciones y describa cómo se relacionan <m>x</m> e <m>y</m> verbal y numéricamente. Adicionalmente, escriba 3 parejas de puntos <m>(x,y)</m> que satisfagan cada ecuación.</p>
+      <ol>
+        <li><p><m>x+1=y</m></p></li>
+        <li><p><m>-3x+5=y</m></p></li>
+        <li><p><m>1-2x=4y+11</m></p></li>
+        <li><p><m>7x+2y=6</m></p></li>
+        <li><p><m>\frac{x}{3}-\frac{1}{2}=y</m></p></li>
+        <li><p><m>x=-4</m></p></li>
+        <li><p><m>x^2 +3x=y</m></p></li>
+        <li><p><m>-x^2 +4x=y</m></p></li>
+        <li><p><m>y-1=x^2-2x</m></p></li>
+        <li><p><m>x^2 +3x=y</m></p></li>
+      </ol>
+
+    </statement>
+    
+    <solution>
+      <p>ssdsfsdvcds    </p>
+  </solution>
+  </exercise>
+  </exercises>
+
+
+
+
+
+</section>

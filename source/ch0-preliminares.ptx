@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-preliminares" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Capítulo 0: Preliminares</title>
+
+  <introduction>
+    <p> En este capítulo exploraremos algunas definiciones básicas necesarias para la construcción de las definiciones que veremos en este curso.</p>
+  </introduction>
+
+  <!-- include sections -->
+  <xi:include href="sec1-ch0-ecuaciones.ptx" />
+
+</chapter>

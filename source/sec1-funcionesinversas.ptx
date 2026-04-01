@@ -29,7 +29,7 @@
       <ol>
         <li><m>Dom(f^{-1})=Ran(f)</m> y <m>Ran(f^{-1})=Dom(f)</m>.</li>
         <li><m>f^{-1}(f(x))=x</m>, para todo <m>x\in Dom(f)</m>.</li>
-        <li><m>f(f^{-1}(x))=x</m>, para todo <m>x\in Dom(f)</m>.</li>
+        <li><m>f(f^{-1}(x))=x</m>, para todo <m>x\in Dom(f^{-1})</m>.</li>
       </ol>
     </statement>
   </proposition>
